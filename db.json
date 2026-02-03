@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@mail.com",
+      "password": "1234",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "user@gmail.com",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "b68d",
+      "email": "tomas@",
+      "password": "12",
+      "role": "user"
+    }
+  ],
+  "orders": [
+    {
+      "id": "d39b",
+      "product": "AAAAAAAA",
+      "status": "pendiente",
+      "userId": "b68d"
+    },
+    {
+      "id": "82a8",
+      "product": "AAAAAAAAAAAAA",
+      "status": "pendiente",
+      "userId": "b68d"
+    },
+    {
+      "id": "150f",
+      "product": "AAAAAAAAAA",
+      "status": "pendiente",
+      "userId": "b68d"
+    }
+  ]
+}
